@@ -1,0 +1,1 @@
+# test_indicator_rule
